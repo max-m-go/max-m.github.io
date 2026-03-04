@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мазжалин Максим - Резюме</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<!-- Кнопка переключения темы -->
+<button id="themeToggle" class="theme-toggle">
+    <i class="fas fa-moon"></i>
+</button>
+
+<header class="header">
+    <div class="container">
+        <div class="header-content">
+            <h1>Мазжалин Максим</h1>
+            <p class="tagline">Golang/PHP Developer</p>
+
+            <!-- Анимация "Типичный кодер" -->
+            <div class="coder-animation">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="title">coder@resume:~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div id="codeOutput"></div>
+                        <div class="cursor">|</div>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#skills">Навыки</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>Обо мне</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Веб-разработчик с фокусом на создание производительных full-stack приложений. Основной опыт работы с PHP и JavaScript, активно развиваю навыки в Go для построения высоконагруженных бэкенд-систем.</p>
+
+                <p>Мой подход к разработке: использование PHP для быстрого создания основной функциональности и Go для компонентов, требующих максимальной производительности. Это позволяет создавать сбалансированные веб-решения, которые быстро разрабатываются и эффективно работают под нагрузкой.</p>
+
+                <h3>Ключевые компетенции:</h3>
+                <div class="competencies">
+                    <div class="competency">
+                        <i class="fab fa-php"></i>
+                        <strong>PHP Development</strong>
+                        <span>Laravel, Symfony, обработка бизнес-логики</span>
+                    </div>
+                    <div class="competency">
+                        <i class="fab fa-js"></i>
+                        <strong>JavaScript</strong>
+                        <span>React, Vue.js, интерактивные интерфейсы</span>
+                    </div>
+                    <div class="competency">
+                        <i class="fas fa-bolt"></i>
+                        <strong>Go</strong>
+                        <span>Высокопроизводительные API и микросервисы</span>
+                    </div>
+                </div>
+
+                <p>Ищу возможность работать над интересными проектами, где смогу применять и развивать свой опыт в веб-разработке, включая использование Go для оптимизации критичных частей системы.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="skills" class="section">
+    <div class="container">
+        <h2>Навыки</h2>
+        <div class="skills-grid">
+            <!-- Frontend -->
+            <div class="skill-category">
+                <h3><i class="fab fa-js"></i> Frontend</h3>
+                <div class="skills-columns">
+                    <div class="skill-item">
+                        <span class="skill-name">HTML5</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="85"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">CSS3</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="80"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Vue.js</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="70"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">React</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="65"></div>
+                        </div>
+                        <span class="skill-percent">65%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-category">
+                <h3><i class="fas fa-server"></i> Backend</h3>
+                <div class="skills-columns">
+                    <div class="skill-item">
+                        <span class="skill-name">PHP</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="75"></div>
+                        </div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Laravel</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="70"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Golang</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="65"></div>
+                        </div>
+                        <span class="skill-percent">65%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">REST API</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="75"></div>
+                        </div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Базы данных и инструменты -->
+            <div class="skill-category">
+                <h3><i class="fas fa-database"></i> Базы данных & Инструменты</h3>
+                <div class="skills-columns">
+                    <div class="skill-item">
+                        <span class="skill-name">PostgreSQL</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="70"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Redis</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="60"></div>
+                        </div>
+                        <span class="skill-percent">60%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Docker</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="60"></div>
+                        </div>
+                        <span class="skill-percent">60%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Goroutines</span>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="55"></div>
+                        </div>
+                        <span class="skill-percent">55%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="contact" class="section">
+    <div class="container">
+        <h2>Контакты</h2>
+        <div class="contact-links">
+
+            <button class="contact-btn email-btn">
+                <i class="fas fa-envelope"></i> Email
+            </button>
+
+            <button class="contact-btn phone-btn">
+                <i class="fas fa-phone"></i> Телефон
+            </button>
+            <a href="https://t.me/max_mmusic" target="_blank">
+                <i class="fab fa-telegram"></i> Telegram
+            </a>
+            <a href="https://github.com/max-m-go" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Max_M. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="scripts/script.js"></script>
+
+<button id="scrollToTop" class="scroll-to-top">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- Модальное окно телефона -->
+<div id="phoneModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Мой телефон</h3>
+        <p class="phone-number">+7 (952) 589-73-10</p>
+        <div class="modal-actions">
+            <a href="tel:+79525897310" class="btn primary">
+                <i class="fas fa-phone"></i> Позвонить
+            </a>
+            <button class="btn secondary" id="copyPhoneBtn">
+                <i class="fas fa-copy"></i> Скопировать номер
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно email -->
+<div id="emailModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Написать мне</h3>
+        <form id="emailForm" class="email-form">
+            <div class="form-group">
+                <label for="emailSubject">Тема</label>
+                <input type="text" id="emailSubject" placeholder="Тема сообщения" required>
+            </div>
+            <div class="form-group">
+                <label for="emailMessage">Сообщение</label>
+                <textarea id="emailMessage" placeholder="Ваше сообщение..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn primary">
+                <i class="fas fa-paper-plane"></i> Отправить через почту
+            </button>
+        </form>
+        <div id="emailStatus" class="status-message"></div>
+    </div>
+</div>
+
+</body>
+</html>
